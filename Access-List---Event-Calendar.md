@@ -1,4 +1,4 @@
-Following are the community members who have access to the event calendar as of now : 
+Following are the community members who have access to the event calendar as of now
 * [Avinash](mailto:avinash@avinash.com.np)
 
 If you have access to the calendar, please add you name to this list. It doesn't make sense to curate the list, but we can keep it alive as a community.
